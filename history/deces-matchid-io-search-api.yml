@@ -1,7 +1,7 @@
 url: https://deces.matchid.io/deces/api/v1/search?q=pompidou
-status: degraded
+status: up
 code: 200
-responseTime: 3308
-lastUpdated: 2026-12-23T20:30:46.941Z
+responseTime: 1330
+lastUpdated: 2026-12-24T00:39:45.248Z
 startTime: 2021-11-27T12:50:15.000Z
 generator: Upptime <https://github.com/upptime/upptime>
